@@ -1,0 +1,26 @@
+Main implementation: successful (exit code 0)
+Walkthrough reproduction: successful (exit code 0)
+Automated tests: PASS
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_constant_vector_correlation_undefined (test_study_time.StudyTimeTests.test_constant_vector_correlation_undefined) ... ok
+test_gradient_first_step_rate_001 (test_study_time.StudyTimeTests.test_gradient_first_step_rate_001) ... ok
+test_gradient_rate_01_reduces_loss (test_study_time.StudyTimeTests.test_gradient_rate_01_reduces_loss) ... ok
+test_mean_exact (test_study_time.StudyTimeTests.test_mean_exact) ... ok
+test_population_variance_exact (test_study_time.StudyTimeTests.test_population_variance_exact) ... ok
+test_sample_variance_exact (test_study_time.StudyTimeTests.test_sample_variance_exact) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
+Outlier comparison: mean 2.8125 -> 5.3125; median 2.75 -> 2.75; population variance 1.55859375 -> 56.24609375.
+Gradient descent losses after 50 updates: rate 0.01 -> 1.1935760031; rate 0.1 -> 0.000000001833; rate 0.5 -> 0.0.
